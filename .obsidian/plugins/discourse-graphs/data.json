@@ -1,0 +1,142 @@
+{
+  "nodeTypes": [
+    {
+      "id": "node_MjWwad6GU05fC-TP2ViNv",
+      "name": "Question",
+      "format": "QUE - {content}",
+      "color": "#99890e",
+      "created": 1798461199278,
+      "modified": 1798461199278,
+      "folderPath": "Questions",
+      "template": "Question"
+    },
+    {
+      "id": "node_4w23J0M3hxZwb1PQDar9v",
+      "name": "Claim",
+      "format": "CLM - {content}",
+      "color": "#7DA13E",
+      "tag": "clm-candidate",
+      "created": 1798461199278,
+      "modified": 1798461199278,
+      "folderPath": "Claims",
+      "template": "Claim"
+    },
+    {
+      "id": "node_fNdaEn6T0NK6TO3kfx5YU",
+      "name": "Evidence",
+      "format": "EVD - {content}",
+      "color": "#DB134A",
+      "tag": "evd-candidate",
+      "created": 1798461199278,
+      "modified": 1798461199278,
+      "folderPath": "Evidence",
+      "template": "Evidence"
+    },
+    {
+      "id": "node_jwJKT4hL-qyXATcvNnk15",
+      "name": "Source",
+      "format": "@{content}",
+      "color": "#9E9E9E",
+      "tag": "src-candidate",
+      "created": 1798461199278,
+      "modified": 1798461199278,
+      "folderPath": "Sources",
+      "template": "Source"
+    }
+  ],
+  "relationTypes": [
+    {
+      "id": "relation_5OBg8-MrU5FEB_jU0VLEC",
+      "label": "supports",
+      "complement": "is supported by",
+      "color": "green",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "id": "relation_ycGN3xKWvvxu1R--hzCRI",
+      "label": "opposes",
+      "complement": "is opposed by",
+      "color": "red",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "id": "relation_WIKRrGc7xqGG09MZQ6Rrb",
+      "label": "informs",
+      "complement": "is informed by",
+      "color": "grey",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "id": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "label": "derived from",
+      "complement": "has derivation",
+      "color": "blue",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    }
+  ],
+  "discourseRelations": [
+    {
+      "id": "rel3_L32uC73BcpVtmIrnQS2DM",
+      "sourceId": "node_fNdaEn6T0NK6TO3kfx5YU",
+      "destinationId": "node_MjWwad6GU05fC-TP2ViNv",
+      "relationshipTypeId": "relation_WIKRrGc7xqGG09MZQ6Rrb",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "id": "rel3_DmvLpCm0sCLYE_7cf3z-s",
+      "sourceId": "node_fNdaEn6T0NK6TO3kfx5YU",
+      "destinationId": "node_4w23J0M3hxZwb1PQDar9v",
+      "relationshipTypeId": "relation_5OBg8-MrU5FEB_jU0VLEC",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "id": "rel3_beegQTUjYi87VnEVEXWGR",
+      "sourceId": "node_fNdaEn6T0NK6TO3kfx5YU",
+      "destinationId": "node_4w23J0M3hxZwb1PQDar9v",
+      "relationshipTypeId": "relation_ycGN3xKWvvxu1R--hzCRI",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "id": "rel3_KsYAii9uTM3VK35nOtyNN",
+      "sourceId": "node_fNdaEn6T0NK6TO3kfx5YU",
+      "destinationId": "node_jwJKT4hL-qyXATcvNnk15",
+      "relationshipTypeId": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "created": 1798461199285,
+      "destinationId": "node_MjWwad6GU05fC-TP2ViNv",
+      "id": "rel3_QM113gnM2FW6xoanxYmmn",
+      "modified": 1798461199285,
+      "relationshipTypeId": "relation_WIKRrGc7xqGG09MZQ6Rrb",
+      "sourceId": "node_4w23J0M3hxZwb1PQDar9v"
+    },
+    {
+      "created": 1798461199285,
+      "destinationId": "node_jwJKT4hL-qyXATcvNnk15",
+      "id": "rel3_Kx1a4ehzJBX1HkS8YVD0g",
+      "modified": 1798461199285,
+      "relationshipTypeId": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "sourceId": "node_4w23J0M3hxZwb1PQDar9v"
+    }
+  ],
+  "nodesFolderPath": "",
+  "canvasFolderPath": "Discourse Canvas",
+  "showIdsInFrontmatter": false,
+  "canvasAttachmentsFolderPath": "attachments",
+  "nodeTagHotkey": "\\",
+  "nodeSearchTrigger": "@",
+  "showHelpMenuStatusBarIcon": false,
+  "showDiscourseContextOverlay": true,
+  "syncModeEnabled": false,
+  "webPublishingEnabled": false,
+  "spaceNames": {}
+}

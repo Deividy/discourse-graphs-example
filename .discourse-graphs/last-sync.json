@@ -1,0 +1,287 @@
+{
+  "relations": {
+    "01a2bca4-1500-7749-ba73-29c8398660e3": {
+      "id": "01a2bca4-1500-7749-ba73-29c8398660e3",
+      "type": "relation_WIKRrGc7xqGG09MZQ6Rrb",
+      "source": "01a2bca4-13d9-7cdb-b9aa-695282abf0d2",
+      "destination": "01a2bca4-13c6-73e1-945b-2158a7a83756",
+      "created": 1798461199616
+    },
+    "01a2bca4-1504-74c1-a82f-e2096607f6fe": {
+      "id": "01a2bca4-1504-74c1-a82f-e2096607f6fe",
+      "type": "relation_WIKRrGc7xqGG09MZQ6Rrb",
+      "source": "01a2bca4-13e3-7a3f-9a18-6a86ac18066d",
+      "destination": "01a2bca4-13c6-73e1-945b-2158a7a83756",
+      "created": 1798461199620
+    },
+    "01a2bca4-150a-7767-b490-58f08917d8bb": {
+      "id": "01a2bca4-150a-7767-b490-58f08917d8bb",
+      "type": "relation_WIKRrGc7xqGG09MZQ6Rrb",
+      "source": "01a2bca4-13ec-7225-9eb8-41ea4888d5d6",
+      "destination": "01a2bca4-13c6-73e1-945b-2158a7a83756",
+      "created": 1798461199626
+    },
+    "01a2bca4-150e-7604-9b0f-39c0f8fe9f79": {
+      "id": "01a2bca4-150e-7604-9b0f-39c0f8fe9f79",
+      "type": "relation_WIKRrGc7xqGG09MZQ6Rrb",
+      "source": "01a2bca4-13f5-7c1c-8d69-d4bb4813e345",
+      "destination": "01a2bca4-13c6-73e1-945b-2158a7a83756",
+      "created": 1798461199630
+    },
+    "01a2bca4-1514-77f0-a2c9-86f425ca701d": {
+      "id": "01a2bca4-1514-77f0-a2c9-86f425ca701d",
+      "type": "relation_WIKRrGc7xqGG09MZQ6Rrb",
+      "source": "01a2bca4-13fe-762d-a488-5efe6cd1d5f5",
+      "destination": "01a2bca4-13d1-7007-9b72-3f86a746287f",
+      "created": 1798461199636
+    },
+    "01a2bca4-151a-760c-9a46-0e5d48fb18cd": {
+      "id": "01a2bca4-151a-760c-9a46-0e5d48fb18cd",
+      "type": "relation_5OBg8-MrU5FEB_jU0VLEC",
+      "source": "01a2bca4-1407-701a-a700-bff904e3ab1f",
+      "destination": "01a2bca4-13d9-7cdb-b9aa-695282abf0d2",
+      "created": 1798461199642
+    },
+    "01a2bca4-1520-7dcc-b114-a28cee96056a": {
+      "id": "01a2bca4-1520-7dcc-b114-a28cee96056a",
+      "type": "relation_5OBg8-MrU5FEB_jU0VLEC",
+      "source": "01a2bca4-1412-7d66-a75b-4cb8e00c4186",
+      "destination": "01a2bca4-13d9-7cdb-b9aa-695282abf0d2",
+      "created": 1798461199648
+    },
+    "01a2bca4-1524-7763-9284-450389875427": {
+      "id": "01a2bca4-1524-7763-9284-450389875427",
+      "type": "relation_5OBg8-MrU5FEB_jU0VLEC",
+      "source": "01a2bca4-1422-7fdf-a750-67ee13b5b4f5",
+      "destination": "01a2bca4-13e3-7a3f-9a18-6a86ac18066d",
+      "created": 1798461199652
+    },
+    "01a2bca4-1528-7066-9379-ca937780ea40": {
+      "id": "01a2bca4-1528-7066-9379-ca937780ea40",
+      "type": "relation_5OBg8-MrU5FEB_jU0VLEC",
+      "source": "01a2bca4-1447-7065-ad58-48c404ad7b63",
+      "destination": "01a2bca4-13f5-7c1c-8d69-d4bb4813e345",
+      "created": 1798461199656
+    },
+    "01a2bca4-152f-79a7-897b-a7d14ce31ea0": {
+      "id": "01a2bca4-152f-79a7-897b-a7d14ce31ea0",
+      "type": "relation_5OBg8-MrU5FEB_jU0VLEC",
+      "source": "01a2bca4-1453-7f9e-a13d-1bacce6738d5",
+      "destination": "01a2bca4-13f5-7c1c-8d69-d4bb4813e345",
+      "created": 1798461199663
+    },
+    "01a2bca4-1535-7c9f-8922-36d3a6720d1f": {
+      "id": "01a2bca4-1535-7c9f-8922-36d3a6720d1f",
+      "type": "relation_5OBg8-MrU5FEB_jU0VLEC",
+      "source": "01a2bca4-145d-7be0-9bb6-79155eec4ef4",
+      "destination": "01a2bca4-13fe-762d-a488-5efe6cd1d5f5",
+      "created": 1798461199669
+    },
+    "01a2bca4-153c-7129-a9e8-b553fd885319": {
+      "id": "01a2bca4-153c-7129-a9e8-b553fd885319",
+      "type": "relation_ycGN3xKWvvxu1R--hzCRI",
+      "source": "01a2bca4-1431-7cab-b502-7bab7c0c7d2c",
+      "destination": "01a2bca4-13ec-7225-9eb8-41ea4888d5d6",
+      "created": 1798461199676
+    },
+    "01a2bca4-1544-7266-b589-55bbf6e72119": {
+      "id": "01a2bca4-1544-7266-b589-55bbf6e72119",
+      "type": "relation_ycGN3xKWvvxu1R--hzCRI",
+      "source": "01a2bca4-143b-78f6-8326-e7d37b5eeec5",
+      "destination": "01a2bca4-13ec-7225-9eb8-41ea4888d5d6",
+      "created": 1798461199684
+    },
+    "01a2bca4-154d-7ee4-a7c5-2a200208ee2c": {
+      "id": "01a2bca4-154d-7ee4-a7c5-2a200208ee2c",
+      "type": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "source": "01a2bca4-1407-701a-a700-bff904e3ab1f",
+      "destination": "01a2bca4-1467-727d-8ae7-ebe92b7024e9",
+      "created": 1798461199693
+    },
+    "01a2bca4-1553-7102-b7fc-087d66882077": {
+      "id": "01a2bca4-1553-7102-b7fc-087d66882077",
+      "type": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "source": "01a2bca4-1412-7d66-a75b-4cb8e00c4186",
+      "destination": "01a2bca4-1477-7140-9fc5-c3578b268af6",
+      "created": 1798461199699
+    },
+    "01a2bca4-1559-7787-b015-472628c9cef4": {
+      "id": "01a2bca4-1559-7787-b015-472628c9cef4",
+      "type": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "source": "01a2bca4-1422-7fdf-a750-67ee13b5b4f5",
+      "destination": "01a2bca4-1487-7720-aa9c-b59f1f2e091b",
+      "created": 1798461199705
+    },
+    "01a2bca4-155e-793f-aba1-235eb380f81c": {
+      "id": "01a2bca4-155e-793f-aba1-235eb380f81c",
+      "type": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "source": "01a2bca4-1431-7cab-b502-7bab7c0c7d2c",
+      "destination": "01a2bca4-1493-79e8-9162-b0135427c424",
+      "created": 1798461199710
+    },
+    "01a2bca4-1563-730a-8fbc-11920054427d": {
+      "id": "01a2bca4-1563-730a-8fbc-11920054427d",
+      "type": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "source": "01a2bca4-143b-78f6-8326-e7d37b5eeec5",
+      "destination": "01a2bca4-1493-79e8-9162-b0135427c424",
+      "created": 1798461199715
+    },
+    "01a2bca4-156a-7b20-89ee-53d55b783461": {
+      "id": "01a2bca4-156a-7b20-89ee-53d55b783461",
+      "type": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "source": "01a2bca4-1447-7065-ad58-48c404ad7b63",
+      "destination": "01a2bca4-14a4-7ad1-a7bd-67afe01ba27c",
+      "created": 1798461199722
+    },
+    "01a2bca4-1573-74a5-a49e-b1168b8c1568": {
+      "id": "01a2bca4-1573-74a5-a49e-b1168b8c1568",
+      "type": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "source": "01a2bca4-1453-7f9e-a13d-1bacce6738d5",
+      "destination": "01a2bca4-14b2-784a-89ef-e0b116436ec9",
+      "created": 1798461199731
+    },
+    "01a2bca4-157b-772a-bfbb-4a53bb1d8ba8": {
+      "id": "01a2bca4-157b-772a-bfbb-4a53bb1d8ba8",
+      "type": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "source": "01a2bca4-145d-7be0-9bb6-79155eec4ef4",
+      "destination": "01a2bca4-14c1-75e8-88f8-bd4c98cc9fa3",
+      "created": 1798461199739
+    },
+    "01a2bca4-1583-7906-ae4b-638b0bf88b10": {
+      "id": "01a2bca4-1583-7906-ae4b-638b0bf88b10",
+      "type": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "source": "01a2bca4-13fe-762d-a488-5efe6cd1d5f5",
+      "destination": "01a2bca4-14d1-749c-8f97-29e5625d6573",
+      "created": 1798461199747
+    }
+  },
+  "nodeTypes": [
+    {
+      "id": "node_MjWwad6GU05fC-TP2ViNv",
+      "name": "Question",
+      "format": "QUE - {content}",
+      "color": "#99890e",
+      "created": 1798461199278,
+      "modified": 1798461199278,
+      "folderPath": "Questions",
+      "template": "Question"
+    },
+    {
+      "id": "node_4w23J0M3hxZwb1PQDar9v",
+      "name": "Claim",
+      "format": "CLM - {content}",
+      "color": "#7DA13E",
+      "tag": "clm-candidate",
+      "created": 1798461199278,
+      "modified": 1798461199278,
+      "folderPath": "Claims",
+      "template": "Claim"
+    },
+    {
+      "id": "node_fNdaEn6T0NK6TO3kfx5YU",
+      "name": "Evidence",
+      "format": "EVD - {content}",
+      "color": "#DB134A",
+      "tag": "evd-candidate",
+      "created": 1798461199278,
+      "modified": 1798461199278,
+      "folderPath": "Evidence",
+      "template": "Evidence"
+    },
+    {
+      "id": "node_jwJKT4hL-qyXATcvNnk15",
+      "name": "Source",
+      "format": "@{content}",
+      "color": "#9E9E9E",
+      "tag": "src-candidate",
+      "created": 1798461199278,
+      "modified": 1798461199278,
+      "folderPath": "Sources",
+      "template": "Source"
+    }
+  ],
+  "relationTypes": [
+    {
+      "id": "relation_5OBg8-MrU5FEB_jU0VLEC",
+      "label": "supports",
+      "complement": "is supported by",
+      "color": "green",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "id": "relation_ycGN3xKWvvxu1R--hzCRI",
+      "label": "opposes",
+      "complement": "is opposed by",
+      "color": "red",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "id": "relation_WIKRrGc7xqGG09MZQ6Rrb",
+      "label": "informs",
+      "complement": "is informed by",
+      "color": "grey",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "id": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "label": "derived from",
+      "complement": "has derivation",
+      "color": "blue",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    }
+  ],
+  "discourseRelations": [
+    {
+      "id": "rel3_L32uC73BcpVtmIrnQS2DM",
+      "sourceId": "node_fNdaEn6T0NK6TO3kfx5YU",
+      "destinationId": "node_MjWwad6GU05fC-TP2ViNv",
+      "relationshipTypeId": "relation_WIKRrGc7xqGG09MZQ6Rrb",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "id": "rel3_DmvLpCm0sCLYE_7cf3z-s",
+      "sourceId": "node_fNdaEn6T0NK6TO3kfx5YU",
+      "destinationId": "node_4w23J0M3hxZwb1PQDar9v",
+      "relationshipTypeId": "relation_5OBg8-MrU5FEB_jU0VLEC",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "id": "rel3_beegQTUjYi87VnEVEXWGR",
+      "sourceId": "node_fNdaEn6T0NK6TO3kfx5YU",
+      "destinationId": "node_4w23J0M3hxZwb1PQDar9v",
+      "relationshipTypeId": "relation_ycGN3xKWvvxu1R--hzCRI",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "id": "rel3_KsYAii9uTM3VK35nOtyNN",
+      "sourceId": "node_fNdaEn6T0NK6TO3kfx5YU",
+      "destinationId": "node_jwJKT4hL-qyXATcvNnk15",
+      "relationshipTypeId": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "created": 1798461199278,
+      "modified": 1798461199278
+    },
+    {
+      "created": 1798461199285,
+      "destinationId": "node_MjWwad6GU05fC-TP2ViNv",
+      "id": "rel3_QM113gnM2FW6xoanxYmmn",
+      "modified": 1798461199285,
+      "relationshipTypeId": "relation_WIKRrGc7xqGG09MZQ6Rrb",
+      "sourceId": "node_4w23J0M3hxZwb1PQDar9v"
+    },
+    {
+      "created": 1798461199285,
+      "destinationId": "node_jwJKT4hL-qyXATcvNnk15",
+      "id": "rel3_Kx1a4ehzJBX1HkS8YVD0g",
+      "modified": 1798461199285,
+      "relationshipTypeId": "relation_E7xphsv7EK7CLjsNXZvyp",
+      "sourceId": "node_4w23J0M3hxZwb1PQDar9v"
+    }
+  ]
+}

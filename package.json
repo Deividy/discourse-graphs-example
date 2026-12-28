@@ -1,0 +1,11 @@
+{
+  "name": "discourse-graphs-example",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20.11" },
+  "scripts": {
+    "test": "node --test",
+    "sync": "node scripts/sync.js"
+  }
+}
