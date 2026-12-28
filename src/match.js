@@ -21,10 +21,3 @@ export function skillScore(asked, known) {
     const matched = countShared(asked, known) / asked.length;
     return said * matched + (1 - said) * UNSAID;
 }
-
-export function titleWords(title) {
-    return title.toLowerCase()
-        .replace(/\bfull-?stack\b/g, 'full stack')
-        .replace(/\bnode\s?js\b/g, 'node.js')
-        .split(/\s+/);
-}

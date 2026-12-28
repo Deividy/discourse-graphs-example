@@ -2,7 +2,7 @@
 nodeTypeId: node_fNdaEn6T0NK6TO3kfx5YU
 nodeInstanceId: 01a2bca4-143b-78f6-8326-e7d37b5eeec5
 codeReferences:
-  - src/match.js#L25-L30
+  - src/title-words.js#L1-L6
 ---
 
 ## What happened
@@ -18,7 +18,7 @@ codeReferences:
 
 Every other spelling. These two are the ones we found.
 
-`src/match.js#L25-L30` `titleWords`
+`src/title-words.js#L1-L6` `titleWords`
 
 ```javascript
 export function titleWords(title) {

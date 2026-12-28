@@ -73,6 +73,7 @@ evidence.
 | `Discourse Canvas` | The graph, drawn |
 | `Notebook` | The notes where it all started |
 | `src`, `test` | The code the evidence is about. `npm test` runs it, no install |
+| `scripts` | What keeps the two editors in sync |
 | `templates` | What a new node starts with |
 
 ## Using both editors

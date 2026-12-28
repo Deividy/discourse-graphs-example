@@ -28,7 +28,7 @@ function copyGraph(t) {
         join(folder, OBSIDIAN_SETTINGS)
     );
     cpSync(join(folder, NEOVIM), join(folder, OBSIDIAN));
-    runSync(folder);
+    assert.equal(runSync(folder).status, 0);
     return folder;
 }
 
