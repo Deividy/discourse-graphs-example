@@ -5,7 +5,6 @@ import { test } from 'node:test';
 
 const ROOT = join(import.meta.dirname, '..');
 const NODE_FOLDERS = ['Questions', 'Claims', 'Evidence', 'Sources'];
-const SETTINGS = '.obsidian/plugins/discourse-graphs/data.json';
 
 function read(path) {
     return readFileSync(join(ROOT, path), 'utf8').replaceAll('\r\n', '\n');
@@ -37,8 +36,4 @@ test('graph: the code in a note is the code in the file', () => {
         const lines = read(path).split('\n').slice(first - 1, last);
         assert.equal(lines.join('\n'), code, path);
     }
-});
-
-test('graph: the settings of Obsidian have no password', () => {
-    assert.ok(!JSON.parse(read(SETTINGS)).spacePassword);
 });

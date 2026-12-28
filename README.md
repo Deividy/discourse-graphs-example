@@ -51,11 +51,11 @@ everything.
 
 1. Open this folder as a vault.
 2. In Community plugins, install and enable Datacore, then Discourse Graph.
-3. Installing starts the plugin with new types, and the notes need the ones
-   from here. Quit Obsidian, bring them back and open it again:
+3. The plugin starts with its own types, and the notes need the ones from
+   here. Quit Obsidian (Cmd+Q on a Mac), copy them and open it again:
 
    ```sh
-   git restore .obsidian/plugins/discourse-graphs/data.json
+   cp .discourse-graphs/data.json .obsidian/plugins/discourse-graphs/data.json
    ```
 
 4. Open `Discourse Canvas/The whole story`.
@@ -93,8 +93,8 @@ It joins what each side added and removes what one side removed. When both
 changed the same thing it stops, says which one and changes nothing. It needs
 Node.js 20.11 or newer. Only want one editor? Ignore it.
 
-If you turn on sync with a Discourse Graphs account in Obsidian, the plugin
-saves a password in its `data.json`. Don't commit that file after that.
+Git ignores the plugins of Obsidian and their settings, where a password may
+be saved.
 
 ## Credits
 

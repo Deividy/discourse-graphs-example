@@ -1,4 +1,6 @@
-import { readFileSync, renameSync, writeFileSync } from 'node:fs';
+import {
+    existsSync, readFileSync, renameSync, writeFileSync
+} from 'node:fs';
 import { join } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { merge } from './merge.js';
@@ -40,7 +42,7 @@ function byId(items) {
 
 function mergeTypes(base, settings) {
     return Object.fromEntries(TYPE_KEYS.map(key => {
-        const [one, other] = settings.map(file => byId(file[key]));
+        const [one, other = one] = settings.map(file => byId(file[key]));
         return [key, Object.values(merge(byId(base[key]), one, other))];
     }));
 }
@@ -49,15 +51,16 @@ function checkTypes(relations, { relationTypes }) {
     const ids = relationTypes.map(({ id }) => id);
     if (Object.values(relations).some(({ type }) => !ids.includes(type))) {
         throw new Error('A relation uses a type that is gone, nothing was '
-            + 'changed. Just installed the Obsidian plugin? Restore its '
-            + 'settings, as the README says');
+            + 'changed. Just installed the Obsidian plugin? Give it '
+            + 'the types from here, as the README says');
     }
 }
 
 function sync() {
     const base = readJson(LAST_SYNC);
     const relationFiles = RELATIONS.map(readJson);
-    const settings = SETTINGS.map(readJson);
+    const settingPaths = SETTINGS.filter(path => existsSync(join(ROOT, path)));
+    const settings = settingPaths.map(readJson);
 
     const relations = merge(
         base.relations, ...relationFiles.map(file => file.relations)
@@ -68,7 +71,7 @@ function sync() {
     RELATIONS.forEach((path, index) => {
         updateJson(path, relationFiles[index], { relations });
     });
-    SETTINGS.forEach((path, index) => {
+    settingPaths.forEach((path, index) => {
         updateJson(path, settings[index], types);
     });
     updateJson(LAST_SYNC, base, { relations, ...types });

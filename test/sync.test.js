@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import {
-    cpSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync
+    cpSync, existsSync, mkdtempSync, readFileSync, rmSync, symlinkSync,
+    writeFileSync
 } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -17,8 +18,7 @@ function copyGraph(t) {
     const folder = mkdtempSync(join(tmpdir(), 'dg-example-'));
     t.after(() => rmSync(folder, { recursive: true }));
     const paths = [
-        'package.json', 'scripts', '.discourse-graphs', OBSIDIAN,
-        OBSIDIAN_SETTINGS
+        'package.json', 'scripts', '.discourse-graphs', OBSIDIAN
     ];
     for (const path of paths) {
         cpSync(join(ROOT, path), join(folder, path), { recursive: true });
@@ -120,6 +120,13 @@ test('sync: settings the Obsidian plugin made again do not replace ours', t => {
     assert.equal(status, 1);
     assert.match(stderr, /type that is gone/);
     assert.equal(readFileSync(ours, 'utf8'), before);
+});
+
+test('sync: it runs without the Obsidian plugin installed', t => {
+    const folder = copyGraph(t);
+    rmSync(join(folder, OBSIDIAN_SETTINGS));
+    assert.equal(runSync(folder).status, 0);
+    assert.ok(!existsSync(join(folder, OBSIDIAN_SETTINGS)));
 });
 
 test('sync: it also runs from a folder that is a link', t => {
