@@ -105,6 +105,23 @@ test('sync: a broken file changes nothing and its text is not shown', t => {
     assert.deepEqual(readRelations(folder, OBSIDIAN), before);
 });
 
+test('sync: settings the Obsidian plugin made again do not replace ours', t => {
+    const folder = copyGraph(t);
+    const ours = join(folder, '.discourse-graphs/data.json');
+    const before = readFileSync(ours, 'utf8');
+    const settings = JSON.parse(before);
+    for (const type of settings.relationTypes) {
+        type.id = `${type.id}-new`;
+    }
+    writeFileSync(join(folder, OBSIDIAN_SETTINGS), JSON.stringify(settings));
+
+    const { status, stderr } = runSync(folder);
+
+    assert.equal(status, 1);
+    assert.match(stderr, /type that is gone/);
+    assert.equal(readFileSync(ours, 'utf8'), before);
+});
+
 test('sync: it also runs from a folder that is a link', t => {
     const folder = copyGraph(t);
     const link = `${folder}-link`;

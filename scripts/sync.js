@@ -45,6 +45,15 @@ function mergeTypes(base, settings) {
     }));
 }
 
+function checkTypes(relations, { relationTypes }) {
+    const ids = relationTypes.map(({ id }) => id);
+    if (Object.values(relations).some(({ type }) => !ids.includes(type))) {
+        throw new Error('A relation uses a type that is gone, nothing was '
+            + 'changed. Just installed the Obsidian plugin? Restore its '
+            + 'settings, as the README says');
+    }
+}
+
 function sync() {
     const base = readJson(LAST_SYNC);
     const relationFiles = RELATIONS.map(readJson);
@@ -54,6 +63,7 @@ function sync() {
         base.relations, ...relationFiles.map(file => file.relations)
     );
     const types = mergeTypes(base, settings);
+    checkTypes(relations, types);
 
     RELATIONS.forEach((path, index) => {
         updateJson(path, relationFiles[index], { relations });

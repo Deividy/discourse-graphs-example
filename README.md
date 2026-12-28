@@ -51,8 +51,14 @@ everything.
 
 1. Open this folder as a vault.
 2. In Community plugins, install and enable Datacore, then Discourse Graph.
-   The types and relations are already set.
-3. Open `Discourse Canvas/The whole story`.
+3. Installing starts the plugin with new types, and the notes need the ones
+   from here. Quit Obsidian, bring them back and open it again:
+
+   ```sh
+   git restore .obsidian/plugins/discourse-graphs/data.json
+   ```
+
+4. Open `Discourse Canvas/The whole story`.
 
 Then go to [Start here](./Start%20here.md): in ten minutes you add your own
 evidence.
