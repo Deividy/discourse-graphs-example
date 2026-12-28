@@ -1,33 +1,35 @@
 # discourse-graphs-example
 
-A small and real discourse graph, to open in **Neovim** or in **Obsidian**.
-Same notes, same relations, same canvas.
+A folder of notes that keeps **why** you believe something, next to the code
+that proves it. Open it in **Neovim** or in **Obsidian** and look around.
 
-I was making [pitjob](https://github.com/umpordez/pitjob), a program that
-reads the job posts for you, and two questions kept coming back: which posts
-are worth reading? And how do I not lose what I learned on the way?
+It has four kinds of note:
 
-Well, here they are, with everything I found. Nothing is made up: each
-evidence has the commit it came from, and some have code you can run :)
+| note | what it is | one from here |
+| :- | :- | :- |
+| **Question** | What you want to know | Why does a session from last week still work? |
+| **Claim** | What you think the answer is | The cookie never expires |
+| **Evidence** | What you saw happen | The cookie says one hour |
+| **Source** | Where you saw it | The code, and the docs of `Set-Cookie` |
+
+And the notes are connected:
 
 ```mermaid
 flowchart LR
-  e1[EVD: pages that still open say the job is closed] -->|supports| c1
-  e2[EVD: InHire answers with a page for a job that is gone] -->|supports| c1
-  e3[EVD: published in July, counted as from April] -->|supports| c2
-  e4[EVD: one known skill scored less than none] -->|opposes| c3
-  e5[EVD: Fullstack and Full Stack were different words] -->|opposes| c3
-  e6[EVD: same kind of place, a no and a go] -->|supports| c4
-  e7[EVD: 3 of 96 passed because of the title] -->|supports| c4
-  e8[EVD: only commits that say why gave these back] -->|supports| c5
-  c1[CLM: a page that opens is not an open job] -->|informs| q1
-  c2[CLM: the date can be the wrong date] -->|informs| q1
-  c3[CLM: counting shared skills is enough] -->|informs| q1
-  c4[CLM: the place is a hint, not a rule] -->|informs| q1
-  c5[CLM: a finding survives when the why is written] -->|informs| q2
-  q1{{QUE: which job posts are worth reading}}
-  q2{{QUE: how do I keep what I learned}}
+  e1[Evidence: the cookie says one hour] -->|opposes| c1
+  e2[Evidence: login does not save the time] -->|supports| c2
+  e3[Evidence: a token from a week ago still works] -->|supports| c2
+  c1[Claim: the cookie never expires] -->|informs| q
+  c2[Claim: the server never forgets a session] -->|informs| q
+  q{{Question: why does a session from last week still work?}}
 ```
+
+The first guess was the cookie, and it was wrong. It stays in the graph with
+the evidence against it, so two months from now nobody has to look there
+again.
+
+The app is a tiny login with a bug left there on purpose. The proof is real:
+run `npm test` and see it happen.
 
 ## Open it
 
@@ -40,12 +42,12 @@ cd discourse-graphs-example
 [discourse-graphs.nvim](https://github.com/Deividy/discourse-graphs.nvim):
 
 ```sh
-nvim src/match.js
+nvim src/session.js
 ```
 
-See the names at the end of the lines? Those are the nodes. Run
-`:DG toggle-discourse-context` to open them, and `:DG open-graph-view` to see
-everything. Done :)
+The name at the end of a line is the evidence about that code. Run
+`:DG toggle-discourse-context` to open it, and `:DG open-graph-view` to see
+all the notes.
 
 **Obsidian**, with the
 [Discourse Graph plugin](https://community.obsidian.md/plugins/discourse-graphs):
@@ -60,23 +62,23 @@ everything. Done :)
    ```
 
 4. Open `Discourse Canvas/The whole story` and press Shift+1 to see it all.
-   Done :)
 
-Now go to [Start here](./Start%20here.md): ten minutes, and you add your own
-evidence.
+Then go to [Start here](./Start%20here.md): in ten minutes you read one
+claim, check its proof and add your own evidence.
 
 ## What is inside
 
 | folder | what it has |
 | :- | :- |
-| `Questions`, `Claims`, `Evidence`, `Sources` | The nodes, one markdown file each |
+| `Questions`, `Claims`, `Evidence`, `Sources` | The notes above, one markdown file each |
 | `Discourse Canvas` | The graph, drawn |
-| `Notebook` | The notes where it all started |
-| `src`, `test` | The code the evidence is about. `npm test` runs it, no install |
+| `src`, `test` | The login with the bug, and the tests that show it. `npm test` runs them, no install |
 | `scripts` | What keeps the two editors in sync |
 | `templates` | What a new node starts with |
 
 ## Using both editors
+
+Only use one? Skip this part.
 
 The notes and the canvas are the same files. The relations and the types are
 not, each plugin keeps its own copy:
@@ -95,8 +97,6 @@ npm run sync
 It joins what each side added and removes what one side removed. When both
 changed the same thing it stops, says which one and changes nothing. It needs
 Node.js 20.11 or newer.
-
-Only use one editor? Forget about this part, you don't need it.
 
 ## Playing around
 

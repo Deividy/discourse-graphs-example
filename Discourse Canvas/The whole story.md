@@ -6,7 +6,7 @@ tldr-dg: true
 ```json !!!_START_OF_TLDRAW_DG_DATA__DO_NOT_CHANGE_THIS_PHRASE_!!!
 {
 	"meta": {
-		"uuid": "3a0a13c4-8c18-49ae-8971-7822219308f7",
+		"uuid": "f132f9cd-46cb-43af-8bef-dd5b8b52296e",
 		"plugin-version": "1.5.2",
 		"tldraw-version": "3.14.2"
 	},
@@ -66,7 +66,7 @@ tldr-dg: true
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {},
-				"id": "shape:4OqZOQjJyIv4NMvUuQZDz",
+				"id": "shape:i-h_H8U1KHpdn6nLNSqEP",
 				"typeName": "shape",
 				"type": "discourse-node",
 				"index": "a1",
@@ -74,8 +74,8 @@ tldr-dg: true
 				"props": {
 					"w": 400,
 					"h": 148,
-					"src": "asset:obsidian.blockref.5f1f0c56-f183-4cf0-84f6-c061d69bc0de",
-					"title": "EVD - Job pages that still opened said the job was closed",
+					"src": "asset:obsidian.blockref.4040eaeb-9fbd-42b9-92aa-619ba85f58f1",
+					"title": "EVD - The cookie tells the browser to forget it after one hour",
 					"nodeTypeId": "node_fNdaEn6T0NK6TO3kfx5YU",
 					"size": "m",
 					"fontFamily": "sans"
@@ -88,16 +88,16 @@ tldr-dg: true
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {},
-				"id": "shape:cJIti-eCMmR4u7XJ0vyRI",
+				"id": "shape:cRIPa-tVf-QVfi-VV3QI0",
 				"typeName": "shape",
 				"type": "discourse-node",
-				"index": "a25qR",
+				"index": "a2AHX",
 				"parentId": "page:page",
 				"props": {
 					"w": 400,
 					"h": 112,
-					"src": "asset:obsidian.blockref.187928c3-805a-42f2-8853-0980c0d75962",
-					"title": "EVD - InHire answers with a page for a job that is gone",
+					"src": "asset:obsidian.blockref.e5cc7770-3812-4d74-bfda-a6038ca68dd1",
+					"title": "EVD - Login saves the user and not the time",
 					"nodeTypeId": "node_fNdaEn6T0NK6TO3kfx5YU",
 					"size": "m",
 					"fontFamily": "sans"
@@ -110,16 +110,16 @@ tldr-dg: true
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {},
-				"id": "shape:0q0iY7sO3Zym_i3n-ecl4",
+				"id": "shape:DAwcYmrw2PvTLZC24xkMb",
 				"typeName": "shape",
 				"type": "discourse-node",
-				"index": "a32Jc",
+				"index": "a38Ky",
 				"parentId": "page:page",
 				"props": {
 					"w": 400,
-					"h": 148,
-					"src": "asset:obsidian.blockref.b531a48c-7d5f-4576-88d1-62a5c3041d35",
-					"title": "EVD - A job published in July counted as from April on Workable",
+					"h": 112,
+					"src": "asset:obsidian.blockref.d6004221-935d-4a89-8953-876887b21783",
+					"title": "EVD - A token from a week ago still opens the account",
 					"nodeTypeId": "node_fNdaEn6T0NK6TO3kfx5YU",
 					"size": "m",
 					"fontFamily": "sans"
@@ -132,148 +132,38 @@ tldr-dg: true
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {},
-				"id": "shape:HfzZAiHs9-jRziac1YxIc",
+				"id": "shape:vwUz5eSNAmVyjl6tdAV11",
 				"typeName": "shape",
 				"type": "discourse-node",
-				"index": "a422i",
-				"parentId": "page:page",
-				"props": {
-					"w": 400,
-					"h": 148,
-					"src": "asset:obsidian.blockref.7d50f964-8a0b-49e0-9d01-a7fe6988db37",
-					"title": "EVD - A post that named one known skill scored less than a post that named none",
-					"nodeTypeId": "node_fNdaEn6T0NK6TO3kfx5YU",
-					"size": "m",
-					"fontFamily": "sans"
-				}
-			},
-			{
-				"x": 0,
-				"y": 1040,
-				"rotation": 0,
-				"isLocked": false,
-				"opacity": 1,
-				"meta": {},
-				"id": "shape:sdjQ4Ags6_epxaXEZmvc6",
-				"typeName": "shape",
-				"type": "discourse-node",
-				"index": "a55Do",
-				"parentId": "page:page",
-				"props": {
-					"w": 400,
-					"h": 148,
-					"src": "asset:obsidian.blockref.17732467-2d11-4b11-a095-0cdd7a205b0f",
-					"title": "EVD - Fullstack and Full Stack were different words in a title",
-					"nodeTypeId": "node_fNdaEn6T0NK6TO3kfx5YU",
-					"size": "m",
-					"fontFamily": "sans"
-				}
-			},
-			{
-				"x": 0,
-				"y": 1300,
-				"rotation": 0,
-				"isLocked": false,
-				"opacity": 1,
-				"meta": {},
-				"id": "shape:xJo-a_AYknNWi9MDbtH62",
-				"typeName": "shape",
-				"type": "discourse-node",
-				"index": "a65Hr",
-				"parentId": "page:page",
-				"props": {
-					"w": 400,
-					"h": 148,
-					"src": "asset:obsidian.blockref.959d126b-356a-480a-8cd0-7b60739f4829",
-					"title": "EVD - The same kind of place got a no most times and a go in others",
-					"nodeTypeId": "node_fNdaEn6T0NK6TO3kfx5YU",
-					"size": "m",
-					"fontFamily": "sans"
-				}
-			},
-			{
-				"x": 0,
-				"y": 1560,
-				"rotation": 0,
-				"isLocked": false,
-				"opacity": 1,
-				"meta": {},
-				"id": "shape:sccaJBEwU61xdz9JP2n70",
-				"typeName": "shape",
-				"type": "discourse-node",
-				"index": "a73Aq",
-				"parentId": "page:page",
-				"props": {
-					"w": 400,
-					"h": 148,
-					"src": "asset:obsidian.blockref.d0bf7f83-1ac1-49c0-ae61-d31374b29718",
-					"title": "EVD - Three of 96 jobs passed because the title said LATAM and the text did not",
-					"nodeTypeId": "node_fNdaEn6T0NK6TO3kfx5YU",
-					"size": "m",
-					"fontFamily": "sans"
-				}
-			},
-			{
-				"x": 0,
-				"y": 1900,
-				"rotation": 0,
-				"isLocked": false,
-				"opacity": 1,
-				"meta": {},
-				"id": "shape:Ujk0IXTv5OK-MJyf3_s9J",
-				"typeName": "shape",
-				"type": "discourse-node",
-				"index": "a87L2",
-				"parentId": "page:page",
-				"props": {
-					"w": 400,
-					"h": 148,
-					"src": "asset:obsidian.blockref.4297b849-d991-48e4-9788-0d541d87d0e4",
-					"title": "EVD - Only the commits that say why gave these findings back",
-					"nodeTypeId": "node_fNdaEn6T0NK6TO3kfx5YU",
-					"size": "m",
-					"fontFamily": "sans"
-				}
-			},
-			{
-				"x": 750,
-				"y": 130,
-				"rotation": 0,
-				"isLocked": false,
-				"opacity": 1,
-				"meta": {},
-				"id": "shape:2LrXt4sKj20gtFT7TVaZP",
-				"typeName": "shape",
-				"type": "discourse-node",
-				"index": "a99om",
+				"index": "a45VL",
 				"parentId": "page:page",
 				"props": {
 					"w": 400,
 					"h": 112,
-					"src": "asset:obsidian.blockref.3ce1426b-b662-466a-afaa-9742253bfb01",
-					"title": "CLM - A page that opens does not mean the job is open",
-					"nodeTypeId": "node_4w23J0M3hxZwb1PQDar9v",
+					"src": "asset:obsidian.blockref.eeb7d149-3025-4cdc-b71a-44c48fcc5e8f",
+					"title": "EVD - A restart forgets every session",
+					"nodeTypeId": "node_fNdaEn6T0NK6TO3kfx5YU",
 					"size": "m",
 					"fontFamily": "sans"
 				}
 			},
 			{
 				"x": 750,
-				"y": 520,
+				"y": 0,
 				"rotation": 0,
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {},
-				"id": "shape:7Wlha_2pb2QWc_uE36sgF",
+				"id": "shape:4RZhaNNjpcYdltCKw6vch",
 				"typeName": "shape",
 				"type": "discourse-node",
-				"index": "aA9QU",
+				"index": "a5AvB",
 				"parentId": "page:page",
 				"props": {
 					"w": 400,
 					"h": 112,
-					"src": "asset:obsidian.blockref.c7b6256f-01bb-44e0-8ee3-80bde5eb6bbb",
-					"title": "CLM - The date on a job post can be the wrong date",
+					"src": "asset:obsidian.blockref.cf691f78-a2c4-4f8c-b179-4e8a406dd60d",
+					"title": "CLM - The cookie never expires",
 					"nodeTypeId": "node_4w23J0M3hxZwb1PQDar9v",
 					"size": "m",
 					"fontFamily": "sans"
@@ -281,21 +171,21 @@ tldr-dg: true
 			},
 			{
 				"x": 750,
-				"y": 910,
+				"y": 390,
 				"rotation": 0,
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {},
-				"id": "shape:dxcVNcITGxtnpQNK70YKl",
+				"id": "shape:zGckTpnnNQbWyQdpvxmqR",
 				"typeName": "shape",
 				"type": "discourse-node",
-				"index": "aB7Ux",
+				"index": "a69m0",
 				"parentId": "page:page",
 				"props": {
 					"w": 400,
 					"h": 112,
-					"src": "asset:obsidian.blockref.5e4b0953-16f5-4a84-ba31-34d33410e4ff",
-					"title": "CLM - Counting shared skills is enough to pick jobs",
+					"src": "asset:obsidian.blockref.f2c8853c-158c-4688-96b1-1026f7122b68",
+					"title": "CLM - The server never forgets a session",
 					"nodeTypeId": "node_4w23J0M3hxZwb1PQDar9v",
 					"size": "m",
 					"fontFamily": "sans"
@@ -303,87 +193,43 @@ tldr-dg: true
 			},
 			{
 				"x": 750,
-				"y": 1430,
-				"rotation": 0,
-				"isLocked": false,
-				"opacity": 1,
-				"meta": {},
-				"id": "shape:vAUGyar7eKG4_0Fp-P_61",
-				"typeName": "shape",
-				"type": "discourse-node",
-				"index": "aCCG2",
-				"parentId": "page:page",
-				"props": {
-					"w": 400,
-					"h": 112,
-					"src": "asset:obsidian.blockref.a6c6770e-39e1-4700-adc0-e6a685a5a2f5",
-					"title": "CLM - The place in a job post is a hint and not a rule",
-					"nodeTypeId": "node_4w23J0M3hxZwb1PQDar9v",
-					"size": "m",
-					"fontFamily": "sans"
-				}
-			},
-			{
-				"x": 750,
-				"y": 1900,
-				"rotation": 0,
-				"isLocked": false,
-				"opacity": 1,
-				"meta": {},
-				"id": "shape:vgi1EWpEcYEm3_MABRjaM",
-				"typeName": "shape",
-				"type": "discourse-node",
-				"index": "aD3IY",
-				"parentId": "page:page",
-				"props": {
-					"w": 400,
-					"h": 148,
-					"src": "asset:obsidian.blockref.397e1d36-2330-4e74-80ac-97830f75382c",
-					"title": "CLM - A finding survives when the why is written next to the change",
-					"nodeTypeId": "node_4w23J0M3hxZwb1PQDar9v",
-					"size": "m",
-					"fontFamily": "sans"
-				}
-			},
-			{
-				"x": 1500,
 				"y": 780,
 				"rotation": 0,
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {},
-				"id": "shape:0L1UAb6fZ6kvEe9CVichm",
+				"id": "shape:oTNKUtywvaTPa7iALmXoU",
 				"typeName": "shape",
 				"type": "discourse-node",
-				"index": "aE4nZ",
+				"index": "a76sx",
 				"parentId": "page:page",
 				"props": {
 					"w": 400,
 					"h": 112,
-					"src": "asset:obsidian.blockref.d12d081c-1095-4106-a535-8cdb53ab0dea",
-					"title": "QUE - Which job posts are worth reading",
-					"nodeTypeId": "node_MjWwad6GU05fC-TP2ViNv",
+					"src": "asset:obsidian.blockref.945d3cbe-f03d-4c47-9c7c-493a0b4f1de1",
+					"title": "CLM - Each deploy hides the problem",
+					"nodeTypeId": "node_4w23J0M3hxZwb1PQDar9v",
 					"size": "m",
 					"fontFamily": "sans"
 				}
 			},
 			{
 				"x": 1500,
-				"y": 1900,
+				"y": 390,
 				"rotation": 0,
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {},
-				"id": "shape:zlI0Ht1VLtsbNY3M8WZwY",
+				"id": "shape:m5yj8ywvxOgER3WYD-dzB",
 				"typeName": "shape",
 				"type": "discourse-node",
-				"index": "aFAMX",
+				"index": "a84XO",
 				"parentId": "page:page",
 				"props": {
 					"w": 400,
 					"h": 112,
-					"src": "asset:obsidian.blockref.e9d34516-6157-4e74-b163-461345e85635",
-					"title": "QUE - How do I keep what I learned when I switch context",
+					"src": "asset:obsidian.blockref.6ddfe08d-4f82-4c3f-bc08-0834c6aa550d",
+					"title": "QUE - Why does a session from last week still work",
 					"nodeTypeId": "node_MjWwad6GU05fC-TP2ViNv",
 					"size": "m",
 					"fontFamily": "sans"
@@ -391,17 +237,17 @@ tldr-dg: true
 			},
 			{
 				"x": 1150,
-				"y": 186,
+				"y": 56,
 				"rotation": 0,
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {
-					"relationInstanceId": "01a2bca4-1500-7749-ba73-29c8398660e3"
+					"relationInstanceId": "01a2bec1-f8d5-7c81-b0d5-d40fba150c2d"
 				},
-				"id": "shape:M9ewfxdnxNN_W37nMKTKF",
+				"id": "shape:-0MQiAvhXO5WS66wvvG2t",
 				"typeName": "shape",
 				"type": "discourse-relation",
-				"index": "aEm57",
+				"index": "a94Dj",
 				"parentId": "page:page",
 				"props": {
 					"dash": "draw",
@@ -431,10 +277,10 @@ tldr-dg: true
 			},
 			{
 				"meta": {},
-				"id": "binding:-O4vvMNBjpN2tOm6Tx0__",
+				"id": "binding:s0HFQKrBVpQTG6ltHxsKR",
 				"type": "discourse-relation",
-				"fromId": "shape:M9ewfxdnxNN_W37nMKTKF",
-				"toId": "shape:2LrXt4sKj20gtFT7TVaZP",
+				"fromId": "shape:-0MQiAvhXO5WS66wvvG2t",
+				"toId": "shape:4RZhaNNjpcYdltCKw6vch",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -449,10 +295,10 @@ tldr-dg: true
 			},
 			{
 				"meta": {},
-				"id": "binding:WyoLeryxQmEBWGhSe7311",
+				"id": "binding:stWbfoU70l7Ko2gD02Xne",
 				"type": "discourse-relation",
-				"fromId": "shape:M9ewfxdnxNN_W37nMKTKF",
-				"toId": "shape:0L1UAb6fZ6kvEe9CVichm",
+				"fromId": "shape:-0MQiAvhXO5WS66wvvG2t",
+				"toId": "shape:m5yj8ywvxOgER3WYD-dzB",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -467,17 +313,17 @@ tldr-dg: true
 			},
 			{
 				"x": 1150,
-				"y": 576,
+				"y": 446,
 				"rotation": 0,
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {
-					"relationInstanceId": "01a2bca4-1504-74c1-a82f-e2096607f6fe"
+					"relationInstanceId": "01a2bec1-f8dc-7b62-8d5c-ce07efca480f"
 				},
-				"id": "shape:ItuFykKUloVboSAkXRKk0",
+				"id": "shape:2XxK6ZX5j42oLrjfI14pb",
 				"typeName": "shape",
 				"type": "discourse-relation",
-				"index": "aEYjB",
+				"index": "a8bDz",
 				"parentId": "page:page",
 				"props": {
 					"dash": "draw",
@@ -507,10 +353,10 @@ tldr-dg: true
 			},
 			{
 				"meta": {},
-				"id": "binding:OK2-baYnkQG8iAe5zfq5v",
+				"id": "binding:gFTB4TiaWStUoGfMOKsSm",
 				"type": "discourse-relation",
-				"fromId": "shape:ItuFykKUloVboSAkXRKk0",
-				"toId": "shape:7Wlha_2pb2QWc_uE36sgF",
+				"fromId": "shape:2XxK6ZX5j42oLrjfI14pb",
+				"toId": "shape:zGckTpnnNQbWyQdpvxmqR",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -525,10 +371,10 @@ tldr-dg: true
 			},
 			{
 				"meta": {},
-				"id": "binding:C03ZDlIrgAagVjTvibADy",
+				"id": "binding:tpBjnLCVlxb83PSqpg130",
 				"type": "discourse-relation",
-				"fromId": "shape:ItuFykKUloVboSAkXRKk0",
-				"toId": "shape:0L1UAb6fZ6kvEe9CVichm",
+				"fromId": "shape:2XxK6ZX5j42oLrjfI14pb",
+				"toId": "shape:m5yj8ywvxOgER3WYD-dzB",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -543,17 +389,17 @@ tldr-dg: true
 			},
 			{
 				"x": 1150,
-				"y": 966,
+				"y": 836,
 				"rotation": 0,
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {
-					"relationInstanceId": "01a2bca4-150a-7767-b490-58f08917d8bb"
+					"relationInstanceId": "01a2bec1-f8e3-70f5-8be1-e6fe60789885"
 				},
-				"id": "shape:GVg7vnvnQmFIi6tpO_s_N",
+				"id": "shape:opBSsmHPp6CosQxcwXUEM",
 				"typeName": "shape",
 				"type": "discourse-relation",
-				"index": "aERwh",
+				"index": "a8Trl",
 				"parentId": "page:page",
 				"props": {
 					"dash": "draw",
@@ -583,10 +429,10 @@ tldr-dg: true
 			},
 			{
 				"meta": {},
-				"id": "binding:h6xqJqXNwk_sFPWAiN_pD",
+				"id": "binding:2JMpw0YmLp8GrVXm4rpz4",
 				"type": "discourse-relation",
-				"fromId": "shape:GVg7vnvnQmFIi6tpO_s_N",
-				"toId": "shape:dxcVNcITGxtnpQNK70YKl",
+				"fromId": "shape:opBSsmHPp6CosQxcwXUEM",
+				"toId": "shape:oTNKUtywvaTPa7iALmXoU",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -601,162 +447,10 @@ tldr-dg: true
 			},
 			{
 				"meta": {},
-				"id": "binding:PxFcB5oKWHQSZpEYkbMpY",
+				"id": "binding:S4PMM6GbXhTYIoFlQVVWm",
 				"type": "discourse-relation",
-				"fromId": "shape:GVg7vnvnQmFIi6tpO_s_N",
-				"toId": "shape:0L1UAb6fZ6kvEe9CVichm",
-				"props": {
-					"isPrecise": false,
-					"isExact": false,
-					"normalizedAnchor": {
-						"x": 0,
-						"y": 0.5
-					},
-					"snap": "none",
-					"terminal": "end"
-				},
-				"typeName": "binding"
-			},
-			{
-				"x": 1150,
-				"y": 1486,
-				"rotation": 0,
-				"isLocked": false,
-				"opacity": 1,
-				"meta": {
-					"relationInstanceId": "01a2bca4-150e-7604-9b0f-39c0f8fe9f79"
-				},
-				"id": "shape:VmRoLjBF4es37xTYqOX0_",
-				"typeName": "shape",
-				"type": "discourse-relation",
-				"index": "aEGNDaJ",
-				"parentId": "page:page",
-				"props": {
-					"dash": "draw",
-					"size": "m",
-					"fill": "none",
-					"color": "grey",
-					"labelColor": "black",
-					"bend": 0,
-					"start": {
-						"x": 0,
-						"y": 0
-					},
-					"end": {
-						"x": 100,
-						"y": 0
-					},
-					"arrowheadStart": "none",
-					"arrowheadEnd": "arrow",
-					"text": "informs",
-					"labelPosition": 0.5,
-					"font": "draw",
-					"scale": 1,
-					"kind": "arc",
-					"elbowMidPoint": 0,
-					"relationTypeId": "relation_WIKRrGc7xqGG09MZQ6Rrb"
-				}
-			},
-			{
-				"meta": {},
-				"id": "binding:Rue8DR5OkVwhDBCka9e4Q",
-				"type": "discourse-relation",
-				"fromId": "shape:VmRoLjBF4es37xTYqOX0_",
-				"toId": "shape:vAUGyar7eKG4_0Fp-P_61",
-				"props": {
-					"isPrecise": false,
-					"isExact": false,
-					"normalizedAnchor": {
-						"x": 1,
-						"y": 0.5
-					},
-					"snap": "none",
-					"terminal": "start"
-				},
-				"typeName": "binding"
-			},
-			{
-				"meta": {},
-				"id": "binding:MXKKWKDG7_PAEZwxMbJQ-",
-				"type": "discourse-relation",
-				"fromId": "shape:VmRoLjBF4es37xTYqOX0_",
-				"toId": "shape:0L1UAb6fZ6kvEe9CVichm",
-				"props": {
-					"isPrecise": false,
-					"isExact": false,
-					"normalizedAnchor": {
-						"x": 0,
-						"y": 0.5
-					},
-					"snap": "none",
-					"terminal": "end"
-				},
-				"typeName": "binding"
-			},
-			{
-				"x": 1150,
-				"y": 1974,
-				"rotation": 0,
-				"isLocked": false,
-				"opacity": 1,
-				"meta": {
-					"relationInstanceId": "01a2bca4-1514-77f0-a2c9-86f425ca701d"
-				},
-				"id": "shape:YlfpuO0CFm9ANCmImpVJJ",
-				"typeName": "shape",
-				"type": "discourse-relation",
-				"index": "aGCGb",
-				"parentId": "page:page",
-				"props": {
-					"dash": "draw",
-					"size": "m",
-					"fill": "none",
-					"color": "grey",
-					"labelColor": "black",
-					"bend": 0,
-					"start": {
-						"x": 0,
-						"y": 0
-					},
-					"end": {
-						"x": 100,
-						"y": 0
-					},
-					"arrowheadStart": "none",
-					"arrowheadEnd": "arrow",
-					"text": "informs",
-					"labelPosition": 0.5,
-					"font": "draw",
-					"scale": 1,
-					"kind": "arc",
-					"elbowMidPoint": 0,
-					"relationTypeId": "relation_WIKRrGc7xqGG09MZQ6Rrb"
-				}
-			},
-			{
-				"meta": {},
-				"id": "binding:FGQAIr0n4gj_hx2PNCLry",
-				"type": "discourse-relation",
-				"fromId": "shape:YlfpuO0CFm9ANCmImpVJJ",
-				"toId": "shape:vgi1EWpEcYEm3_MABRjaM",
-				"props": {
-					"isPrecise": false,
-					"isExact": false,
-					"normalizedAnchor": {
-						"x": 1,
-						"y": 0.5
-					},
-					"snap": "none",
-					"terminal": "start"
-				},
-				"typeName": "binding"
-			},
-			{
-				"meta": {},
-				"id": "binding:7gDMgKO-xG1nDZJ9QMKNc",
-				"type": "discourse-relation",
-				"fromId": "shape:YlfpuO0CFm9ANCmImpVJJ",
-				"toId": "shape:zlI0Ht1VLtsbNY3M8WZwY",
+				"fromId": "shape:opBSsmHPp6CosQxcwXUEM",
+				"toId": "shape:m5yj8ywvxOgER3WYD-dzB",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -776,18 +470,18 @@ tldr-dg: true
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {
-					"relationInstanceId": "01a2bca4-151a-760c-9a46-0e5d48fb18cd"
+					"relationInstanceId": "01a2bec1-f8ea-79f2-88e7-6350fa85a1c6"
 				},
-				"id": "shape:H9xucMX5ryj4kDmVJ8nI7",
+				"id": "shape:Wj_YxcpGZjnDFawqO_jSp",
 				"typeName": "shape",
 				"type": "discourse-relation",
-				"index": "a9iKj",
+				"index": "a5kUE",
 				"parentId": "page:page",
 				"props": {
 					"dash": "draw",
 					"size": "m",
 					"fill": "none",
-					"color": "green",
+					"color": "red",
 					"labelColor": "black",
 					"bend": 0,
 					"start": {
@@ -800,21 +494,21 @@ tldr-dg: true
 					},
 					"arrowheadStart": "none",
 					"arrowheadEnd": "arrow",
-					"text": "supports",
+					"text": "opposes",
 					"labelPosition": 0.5,
 					"font": "draw",
 					"scale": 1,
 					"kind": "arc",
 					"elbowMidPoint": 0,
-					"relationTypeId": "relation_5OBg8-MrU5FEB_jU0VLEC"
+					"relationTypeId": "relation_ycGN3xKWvvxu1R--hzCRI"
 				}
 			},
 			{
 				"meta": {},
-				"id": "binding:IXSFKja-2PMze-smRpkTc",
+				"id": "binding:KN-qoOJhDnhqb_RG3pCmj",
 				"type": "discourse-relation",
-				"fromId": "shape:H9xucMX5ryj4kDmVJ8nI7",
-				"toId": "shape:4OqZOQjJyIv4NMvUuQZDz",
+				"fromId": "shape:Wj_YxcpGZjnDFawqO_jSp",
+				"toId": "shape:i-h_H8U1KHpdn6nLNSqEP",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -829,10 +523,10 @@ tldr-dg: true
 			},
 			{
 				"meta": {},
-				"id": "binding:nVPlPFOqDnJf5H5NDqRsU",
+				"id": "binding:omaR_yzMbh-IDTdd7CQh6",
 				"type": "discourse-relation",
-				"fromId": "shape:H9xucMX5ryj4kDmVJ8nI7",
-				"toId": "shape:2LrXt4sKj20gtFT7TVaZP",
+				"fromId": "shape:Wj_YxcpGZjnDFawqO_jSp",
+				"toId": "shape:4RZhaNNjpcYdltCKw6vch",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -852,12 +546,12 @@ tldr-dg: true
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {
-					"relationInstanceId": "01a2bca4-1520-7dcc-b114-a28cee96056a"
+					"relationInstanceId": "01a2bec1-f8f1-7caa-b4c9-89e65f2bc36c"
 				},
-				"id": "shape:oltaE1GZ-Ig4qdtSbAHyd",
+				"id": "shape:g_An_1Kklmxd1pCwBS9vX",
 				"typeName": "shape",
 				"type": "discourse-relation",
-				"index": "a9TeQ",
+				"index": "a6lVH",
 				"parentId": "page:page",
 				"props": {
 					"dash": "draw",
@@ -887,10 +581,10 @@ tldr-dg: true
 			},
 			{
 				"meta": {},
-				"id": "binding:oALwPJTYZ1nKwlg6XtINQ",
+				"id": "binding:tYVUzLXmcCfE5kAAomuFs",
 				"type": "discourse-relation",
-				"fromId": "shape:oltaE1GZ-Ig4qdtSbAHyd",
-				"toId": "shape:cJIti-eCMmR4u7XJ0vyRI",
+				"fromId": "shape:g_An_1Kklmxd1pCwBS9vX",
+				"toId": "shape:cRIPa-tVf-QVfi-VV3QI0",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -905,10 +599,10 @@ tldr-dg: true
 			},
 			{
 				"meta": {},
-				"id": "binding:Vk5vWtN0RdprPNJP9VGYC",
+				"id": "binding:yL_AoE0ahY9BC3Tl-gvwY",
 				"type": "discourse-relation",
-				"fromId": "shape:oltaE1GZ-Ig4qdtSbAHyd",
-				"toId": "shape:2LrXt4sKj20gtFT7TVaZP",
+				"fromId": "shape:g_An_1Kklmxd1pCwBS9vX",
+				"toId": "shape:zGckTpnnNQbWyQdpvxmqR",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -923,17 +617,17 @@ tldr-dg: true
 			},
 			{
 				"x": 400,
-				"y": 594,
+				"y": 576,
 				"rotation": 0,
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {
-					"relationInstanceId": "01a2bca4-1524-7763-9284-450389875427"
+					"relationInstanceId": "01a2bec1-f8f8-7493-8cf5-359123786011"
 				},
-				"id": "shape:MhEDQFWNPTEklbQhwN3BE",
+				"id": "shape:sBL8Rn_8nJGhoVqG4MLo_",
 				"typeName": "shape",
 				"type": "discourse-relation",
-				"index": "aAg2S",
+				"index": "a6aHU",
 				"parentId": "page:page",
 				"props": {
 					"dash": "draw",
@@ -963,10 +657,10 @@ tldr-dg: true
 			},
 			{
 				"meta": {},
-				"id": "binding:tkVsDGG8OhRdgYq520SDn",
+				"id": "binding:Ho_4jxSjY9NjcDc1j7qUG",
 				"type": "discourse-relation",
-				"fromId": "shape:MhEDQFWNPTEklbQhwN3BE",
-				"toId": "shape:0q0iY7sO3Zym_i3n-ecl4",
+				"fromId": "shape:sBL8Rn_8nJGhoVqG4MLo_",
+				"toId": "shape:DAwcYmrw2PvTLZC24xkMb",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -981,10 +675,10 @@ tldr-dg: true
 			},
 			{
 				"meta": {},
-				"id": "binding:ImMROqWbCdB-fBtOMBYkv",
+				"id": "binding:agp2H1lw9ql6zQnrjrFst",
 				"type": "discourse-relation",
-				"fromId": "shape:MhEDQFWNPTEklbQhwN3BE",
-				"toId": "shape:7Wlha_2pb2QWc_uE36sgF",
+				"fromId": "shape:sBL8Rn_8nJGhoVqG4MLo_",
+				"toId": "shape:zGckTpnnNQbWyQdpvxmqR",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -999,17 +693,17 @@ tldr-dg: true
 			},
 			{
 				"x": 400,
-				"y": 1374,
+				"y": 836,
 				"rotation": 0,
 				"isLocked": false,
 				"opacity": 1,
 				"meta": {
-					"relationInstanceId": "01a2bca4-1528-7066-9379-ca937780ea40"
+					"relationInstanceId": "01a2bec1-f8ff-7328-9801-a6e41385475e"
 				},
-				"id": "shape:r2K60V46qj2gVnfCTBKNh",
+				"id": "shape:AoOISVsATjrW9MRUSA2hx",
 				"typeName": "shape",
 				"type": "discourse-relation",
-				"index": "aCkTa",
+				"index": "a7f1d",
 				"parentId": "page:page",
 				"props": {
 					"dash": "draw",
@@ -1039,10 +733,10 @@ tldr-dg: true
 			},
 			{
 				"meta": {},
-				"id": "binding:uMWWdNUmCSNCMX7_SYA5c",
+				"id": "binding:xnZkdXbNzf5tpv2_dCAMI",
 				"type": "discourse-relation",
-				"fromId": "shape:r2K60V46qj2gVnfCTBKNh",
-				"toId": "shape:xJo-a_AYknNWi9MDbtH62",
+				"fromId": "shape:AoOISVsATjrW9MRUSA2hx",
+				"toId": "shape:vwUz5eSNAmVyjl6tdAV11",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -1057,314 +751,10 @@ tldr-dg: true
 			},
 			{
 				"meta": {},
-				"id": "binding:1k02ucTVxZ0pmI8B8p1NZ",
+				"id": "binding:vi-8p7nreirHZNQXP0F29",
 				"type": "discourse-relation",
-				"fromId": "shape:r2K60V46qj2gVnfCTBKNh",
-				"toId": "shape:vAUGyar7eKG4_0Fp-P_61",
-				"props": {
-					"isPrecise": false,
-					"isExact": false,
-					"normalizedAnchor": {
-						"x": 0,
-						"y": 0.5
-					},
-					"snap": "none",
-					"terminal": "end"
-				},
-				"typeName": "binding"
-			},
-			{
-				"x": 400,
-				"y": 1634,
-				"rotation": 0,
-				"isLocked": false,
-				"opacity": 1,
-				"meta": {
-					"relationInstanceId": "01a2bca4-152f-79a7-897b-a7d14ce31ea0"
-				},
-				"id": "shape:ezX4KsaCOYY7ZLbiFooDX",
-				"typeName": "shape",
-				"type": "discourse-relation",
-				"index": "aCbq7",
-				"parentId": "page:page",
-				"props": {
-					"dash": "draw",
-					"size": "m",
-					"fill": "none",
-					"color": "green",
-					"labelColor": "black",
-					"bend": 0,
-					"start": {
-						"x": 0,
-						"y": 0
-					},
-					"end": {
-						"x": 100,
-						"y": 0
-					},
-					"arrowheadStart": "none",
-					"arrowheadEnd": "arrow",
-					"text": "supports",
-					"labelPosition": 0.5,
-					"font": "draw",
-					"scale": 1,
-					"kind": "arc",
-					"elbowMidPoint": 0,
-					"relationTypeId": "relation_5OBg8-MrU5FEB_jU0VLEC"
-				}
-			},
-			{
-				"meta": {},
-				"id": "binding:XnHyd3lkYer6Tl9e1nUWl",
-				"type": "discourse-relation",
-				"fromId": "shape:ezX4KsaCOYY7ZLbiFooDX",
-				"toId": "shape:sccaJBEwU61xdz9JP2n70",
-				"props": {
-					"isPrecise": false,
-					"isExact": false,
-					"normalizedAnchor": {
-						"x": 1,
-						"y": 0.5
-					},
-					"snap": "none",
-					"terminal": "start"
-				},
-				"typeName": "binding"
-			},
-			{
-				"meta": {},
-				"id": "binding:ZYU3osRSrHg2-iredgedH",
-				"type": "discourse-relation",
-				"fromId": "shape:ezX4KsaCOYY7ZLbiFooDX",
-				"toId": "shape:vAUGyar7eKG4_0Fp-P_61",
-				"props": {
-					"isPrecise": false,
-					"isExact": false,
-					"normalizedAnchor": {
-						"x": 0,
-						"y": 0.5
-					},
-					"snap": "none",
-					"terminal": "end"
-				},
-				"typeName": "binding"
-			},
-			{
-				"x": 400,
-				"y": 1974,
-				"rotation": 0,
-				"isLocked": false,
-				"opacity": 1,
-				"meta": {
-					"relationInstanceId": "01a2bca4-1535-7c9f-8922-36d3a6720d1f"
-				},
-				"id": "shape:eQrYQ0hc1tvo1ktvGsjvJ",
-				"typeName": "shape",
-				"type": "discourse-relation",
-				"index": "aDZyt",
-				"parentId": "page:page",
-				"props": {
-					"dash": "draw",
-					"size": "m",
-					"fill": "none",
-					"color": "green",
-					"labelColor": "black",
-					"bend": 0,
-					"start": {
-						"x": 0,
-						"y": 0
-					},
-					"end": {
-						"x": 100,
-						"y": 0
-					},
-					"arrowheadStart": "none",
-					"arrowheadEnd": "arrow",
-					"text": "supports",
-					"labelPosition": 0.5,
-					"font": "draw",
-					"scale": 1,
-					"kind": "arc",
-					"elbowMidPoint": 0,
-					"relationTypeId": "relation_5OBg8-MrU5FEB_jU0VLEC"
-				}
-			},
-			{
-				"meta": {},
-				"id": "binding:MWYmiDW3DdS8MFkI39EnF",
-				"type": "discourse-relation",
-				"fromId": "shape:eQrYQ0hc1tvo1ktvGsjvJ",
-				"toId": "shape:Ujk0IXTv5OK-MJyf3_s9J",
-				"props": {
-					"isPrecise": false,
-					"isExact": false,
-					"normalizedAnchor": {
-						"x": 1,
-						"y": 0.5
-					},
-					"snap": "none",
-					"terminal": "start"
-				},
-				"typeName": "binding"
-			},
-			{
-				"meta": {},
-				"id": "binding:9kzLmlTYp0Sxv0rsm22p6",
-				"type": "discourse-relation",
-				"fromId": "shape:eQrYQ0hc1tvo1ktvGsjvJ",
-				"toId": "shape:vgi1EWpEcYEm3_MABRjaM",
-				"props": {
-					"isPrecise": false,
-					"isExact": false,
-					"normalizedAnchor": {
-						"x": 0,
-						"y": 0.5
-					},
-					"snap": "none",
-					"terminal": "end"
-				},
-				"typeName": "binding"
-			},
-			{
-				"x": 400,
-				"y": 854,
-				"rotation": 0,
-				"isLocked": false,
-				"opacity": 1,
-				"meta": {
-					"relationInstanceId": "01a2bca4-153c-7129-a9e8-b553fd885319"
-				},
-				"id": "shape:mf1JmxsIa7uxmVwPNhtDa",
-				"typeName": "shape",
-				"type": "discourse-relation",
-				"index": "aBhg2",
-				"parentId": "page:page",
-				"props": {
-					"dash": "draw",
-					"size": "m",
-					"fill": "none",
-					"color": "red",
-					"labelColor": "black",
-					"bend": 0,
-					"start": {
-						"x": 0,
-						"y": 0
-					},
-					"end": {
-						"x": 100,
-						"y": 0
-					},
-					"arrowheadStart": "none",
-					"arrowheadEnd": "arrow",
-					"text": "opposes",
-					"labelPosition": 0.5,
-					"font": "draw",
-					"scale": 1,
-					"kind": "arc",
-					"elbowMidPoint": 0,
-					"relationTypeId": "relation_ycGN3xKWvvxu1R--hzCRI"
-				}
-			},
-			{
-				"meta": {},
-				"id": "binding:uOIso68Woei9VOTmz9vyQ",
-				"type": "discourse-relation",
-				"fromId": "shape:mf1JmxsIa7uxmVwPNhtDa",
-				"toId": "shape:HfzZAiHs9-jRziac1YxIc",
-				"props": {
-					"isPrecise": false,
-					"isExact": false,
-					"normalizedAnchor": {
-						"x": 1,
-						"y": 0.5
-					},
-					"snap": "none",
-					"terminal": "start"
-				},
-				"typeName": "binding"
-			},
-			{
-				"meta": {},
-				"id": "binding:7diya1ioKt_USPatPs1Mi",
-				"type": "discourse-relation",
-				"fromId": "shape:mf1JmxsIa7uxmVwPNhtDa",
-				"toId": "shape:dxcVNcITGxtnpQNK70YKl",
-				"props": {
-					"isPrecise": false,
-					"isExact": false,
-					"normalizedAnchor": {
-						"x": 0,
-						"y": 0.5
-					},
-					"snap": "none",
-					"terminal": "end"
-				},
-				"typeName": "binding"
-			},
-			{
-				"x": 400,
-				"y": 1114,
-				"rotation": 0,
-				"isLocked": false,
-				"opacity": 1,
-				"meta": {
-					"relationInstanceId": "01a2bca4-1544-7266-b589-55bbf6e72119"
-				},
-				"id": "shape:E1vXAXOG9Q9F85xSVZmdS",
-				"typeName": "shape",
-				"type": "discourse-relation",
-				"index": "aBUH5",
-				"parentId": "page:page",
-				"props": {
-					"dash": "draw",
-					"size": "m",
-					"fill": "none",
-					"color": "red",
-					"labelColor": "black",
-					"bend": 0,
-					"start": {
-						"x": 0,
-						"y": 0
-					},
-					"end": {
-						"x": 100,
-						"y": 0
-					},
-					"arrowheadStart": "none",
-					"arrowheadEnd": "arrow",
-					"text": "opposes",
-					"labelPosition": 0.5,
-					"font": "draw",
-					"scale": 1,
-					"kind": "arc",
-					"elbowMidPoint": 0,
-					"relationTypeId": "relation_ycGN3xKWvvxu1R--hzCRI"
-				}
-			},
-			{
-				"meta": {},
-				"id": "binding:WHfvDuD6bly9kUlnYzGqS",
-				"type": "discourse-relation",
-				"fromId": "shape:E1vXAXOG9Q9F85xSVZmdS",
-				"toId": "shape:sdjQ4Ags6_epxaXEZmvc6",
-				"props": {
-					"isPrecise": false,
-					"isExact": false,
-					"normalizedAnchor": {
-						"x": 1,
-						"y": 0.5
-					},
-					"snap": "none",
-					"terminal": "start"
-				},
-				"typeName": "binding"
-			},
-			{
-				"meta": {},
-				"id": "binding:btCSJOEXBXqYdGUaBx20K",
-				"type": "discourse-relation",
-				"fromId": "shape:E1vXAXOG9Q9F85xSVZmdS",
-				"toId": "shape:dxcVNcITGxtnpQNK70YKl",
+				"fromId": "shape:AoOISVsATjrW9MRUSA2hx",
+				"toId": "shape:oTNKUtywvaTPa7iALmXoU",
 				"props": {
 					"isPrecise": false,
 					"isExact": false,
@@ -1382,47 +772,26 @@ tldr-dg: true
 }
 !!!_END_OF_TLDRAW_DG_DATA__DO_NOT_CHANGE_THIS_PHRASE_!!!
 ```
-[[EVD - Job pages that still opened said the job was closed]]
-^5f1f0c56-f183-4cf0-84f6-c061d69bc0de
+[[EVD - The cookie tells the browser to forget it after one hour]]
+^4040eaeb-9fbd-42b9-92aa-619ba85f58f1
 
-[[EVD - InHire answers with a page for a job that is gone]]
-^187928c3-805a-42f2-8853-0980c0d75962
+[[EVD - Login saves the user and not the time]]
+^e5cc7770-3812-4d74-bfda-a6038ca68dd1
 
-[[EVD - A job published in July counted as from April on Workable]]
-^b531a48c-7d5f-4576-88d1-62a5c3041d35
+[[EVD - A token from a week ago still opens the account]]
+^d6004221-935d-4a89-8953-876887b21783
 
-[[EVD - A post that named one known skill scored less than a post that named none]]
-^7d50f964-8a0b-49e0-9d01-a7fe6988db37
+[[EVD - A restart forgets every session]]
+^eeb7d149-3025-4cdc-b71a-44c48fcc5e8f
 
-[[EVD - Fullstack and Full Stack were different words in a title]]
-^17732467-2d11-4b11-a095-0cdd7a205b0f
+[[CLM - The cookie never expires]]
+^cf691f78-a2c4-4f8c-b179-4e8a406dd60d
 
-[[EVD - The same kind of place got a no most times and a go in others]]
-^959d126b-356a-480a-8cd0-7b60739f4829
+[[CLM - The server never forgets a session]]
+^f2c8853c-158c-4688-96b1-1026f7122b68
 
-[[EVD - Three of 96 jobs passed because the title said LATAM and the text did not]]
-^d0bf7f83-1ac1-49c0-ae61-d31374b29718
+[[CLM - Each deploy hides the problem]]
+^945d3cbe-f03d-4c47-9c7c-493a0b4f1de1
 
-[[EVD - Only the commits that say why gave these findings back]]
-^4297b849-d991-48e4-9788-0d541d87d0e4
-
-[[CLM - A page that opens does not mean the job is open]]
-^3ce1426b-b662-466a-afaa-9742253bfb01
-
-[[CLM - The date on a job post can be the wrong date]]
-^c7b6256f-01bb-44e0-8ee3-80bde5eb6bbb
-
-[[CLM - Counting shared skills is enough to pick jobs]]
-^5e4b0953-16f5-4a84-ba31-34d33410e4ff
-
-[[CLM - The place in a job post is a hint and not a rule]]
-^a6c6770e-39e1-4700-adc0-e6a685a5a2f5
-
-[[CLM - A finding survives when the why is written next to the change]]
-^397e1d36-2330-4e74-80ac-97830f75382c
-
-[[QUE - Which job posts are worth reading]]
-^d12d081c-1095-4106-a535-8cdb53ab0dea
-
-[[QUE - How do I keep what I learned when I switch context]]
-^e9d34516-6157-4e74-b163-461345e85635
+[[QUE - Why does a session from last week still work]]
+^6ddfe08d-4f82-4c3f-bc08-0834c6aa550d

@@ -5,7 +5,7 @@ import { test } from 'node:test';
 
 const ROOT = join(import.meta.dirname, '..');
 const RELATIONS = ['relations.json', '.discourse-graphs/relations.json'];
-const OTHER_FOLDERS = ['.', 'Notebook', 'Discourse Canvas'];
+const OTHER_FOLDERS = ['.', 'Discourse Canvas'];
 const LINK = /\[\[([^\]|#]+)[^\]]*\]\]/g;
 const QUOTE = /^`(.+#L\d+-L\d+)`.*\n\n```\w*\n([\s\S]*?)\n```$/gm;
 
