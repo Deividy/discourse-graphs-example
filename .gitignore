@@ -1,8 +1,16 @@
+# System
 .DS_Store
 .trash/
 *.tmp
+
+# Obsidian: your screen, your plugins and their settings (a password may be there)
 .obsidian/*
 !.obsidian/app.json
 !.obsidian/core-plugins.json
 !.obsidian/community-plugins.json
 !.obsidian/templates.json
+
+# What you create while playing around: new canvases, tables and empty notes
+Canvas-*.md
+Untitled*
+*.base

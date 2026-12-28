@@ -1,14 +1,14 @@
 # Start here
 
-Ten minutes, from reading a graph to adding to it. In Neovim a command is
+Ten minutes: you read a graph, then you add to it. In Neovim a command is
 `:DG name`. In Obsidian it is in the command palette, with the same name.
 
 ## 1. Read one claim
 
 Open [[CLM - Counting shared skills is enough to pick jobs]] and run
 **toggle-discourse-context**. The panel shows that two pieces of evidence
-**oppose** it. The claim is wrong, and it is still here: now nobody has to try
-it again.
+**oppose** it. So the claim is wrong, and it is still here. Why? Now nobody has
+to try it again :)
 
 ## 2. Go to the proof
 
@@ -40,8 +40,8 @@ same time is faster than asking for everything". Then open your evidence and
 connect it: **add-relation** in Neovim, or the discourse context panel in
 Obsidian.
 
-Now the honest part, under "What it does not show": it was one job, tested
-once, and the five parts read more tokens.
+Now the honest part, in "What it does not show": it was one job, tested once,
+and the five parts read more tokens.
 
 ## 5. See it all
 
@@ -50,5 +50,6 @@ every node.
 
 ## Then make it yours
 
-Delete the nodes, keep `templates`, `.discourse-graphs` and `.obsidian`, and
-write the first question you are tired of answering twice.
+Delete the notes, `src` and `test`, empty the `relations` in the two
+`relations.json`, and write the first question you are tired of answering
+twice.

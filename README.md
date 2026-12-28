@@ -1,13 +1,14 @@
 # discourse-graphs-example
 
-A small, real discourse graph that opens in **Neovim** and in **Obsidian**.
+A small and real discourse graph, to open in **Neovim** or in **Obsidian**.
 Same notes, same relations, same canvas.
 
-It is about two questions I had while making
-[pitjob](https://github.com/umpordez/pitjob), a program that reads job posts
-for you: which posts are worth reading, and how to not lose what I learned on
-the way. Nothing here is made up: each evidence has the commit it came from,
-and some have code you can run.
+I was making [pitjob](https://github.com/umpordez/pitjob), a program that
+reads the job posts for you, and two questions kept coming back: which posts
+are worth reading? And how do I not lose what I learned on the way?
+
+Well, here they are, with everything I found. Nothing is made up: each
+evidence has the commit it came from, and some have code you can run :)
 
 ```mermaid
 flowchart LR
@@ -42,9 +43,9 @@ cd discourse-graphs-example
 nvim src/match.js
 ```
 
-The names of the nodes are at the end of the lines. Run
-`:DG toggle-discourse-context` to see them, and `:DG open-graph-view` to see
-everything.
+See the names at the end of the lines? Those are the nodes. Run
+`:DG toggle-discourse-context` to open them, and `:DG open-graph-view` to see
+everything. Done :)
 
 **Obsidian**, with the
 [Discourse Graph plugin](https://community.obsidian.md/plugins/discourse-graphs):
@@ -58,9 +59,10 @@ everything.
    cp .discourse-graphs/data.json .obsidian/plugins/discourse-graphs/data.json
    ```
 
-4. Open `Discourse Canvas/The whole story`.
+4. Open `Discourse Canvas/The whole story` and press Shift+1 to see it all.
+   Done :)
 
-Then go to [Start here](./Start%20here.md): in ten minutes you add your own
+Now go to [Start here](./Start%20here.md): ten minutes, and you add your own
 evidence.
 
 ## What is inside
@@ -76,7 +78,7 @@ evidence.
 ## Using both editors
 
 The notes and the canvas are the same files. The relations and the types are
-not: each plugin keeps its own copy.
+not, each plugin keeps its own copy:
 
 | | Neovim | Obsidian |
 | :- | :- | :- |
@@ -91,10 +93,22 @@ npm run sync
 
 It joins what each side added and removes what one side removed. When both
 changed the same thing it stops, says which one and changes nothing. It needs
-Node.js 20.11 or newer. Only want one editor? Ignore it.
+Node.js 20.11 or newer.
 
-Git ignores the plugins of Obsidian and their settings, where a password may
-be saved.
+Only use one editor? Forget about this part, you don't need it.
+
+## Playing around
+
+Break it, that is what it is for. Git ignores your Obsidian plugins and
+settings, and the new canvases and tables you create. Obsidian saves where
+your screen was inside the canvas, so git shows it as changed: no problem.
+
+To put everything that was here back as it was (it throws away what you
+changed in these files):
+
+```sh
+git restore .
+```
 
 ## Credits
 
